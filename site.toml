@@ -13,6 +13,7 @@ shloka_source = "Attributed to the Padma Purāṇa (Kārttika-māhātmya); quote
 # the home page (scripts/build-site.py): the pitch and three ideas
 lead = "Search YouTube, play it now."
 more = "raga is YouTube in a Vyom panel: search as you type, with thumbnails, durations and channels. Music goes straight into MPD's queue; a video opens in mpv."
+still = "assets/tour/still.webp"   # on M82, demo data (until its tour is made)
 
 [[ideas]]
 title = "Search as you type"
