@@ -15,6 +15,9 @@
 </p>
 <!-- /identity -->
 
+> [!NOTE]
+> **Retired from Vayu.** [nāda](https://nada.theyashsawarkar.dev/) plays YouTube Music and [drishya](https://drishya.theyashsawarkar.dev/) plays YouTube videos. raga still works, and its code stays here for anyone who wants it.
+
 <p align="center">
   <b>Search YouTube and play: music straight into MPD's queue (rmpc), or a video in mpv. Thumbnails, durations, channels.</b><br>
   YouTube music and video. A tool for <a href="https://github.com/Theyashsawarkar/vyom">Vyom</a>, keyboard-driven panels for Wayland.

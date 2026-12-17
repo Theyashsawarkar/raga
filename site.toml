@@ -29,3 +29,9 @@ icon = "music"
 title = "Video in mpv"
 text = "Or watch it, in a player that stays out of the way."
 icon = "eye"
+
+# Retired from Vayu (2026-12-17): the page stays for anyone who still wants raga.
+[retired]
+by = "nada"
+by_name = "nāda"
+why = "[nāda](https://nada.theyashsawarkar.dev/) plays YouTube Music and [drishya](https://drishya.theyashsawarkar.dev/) plays YouTube videos."

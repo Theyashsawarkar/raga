@@ -4,6 +4,7 @@ Newest first. Releases are tags (`vX.Y.Z`).
 
 ## Unreleased
 
+- **Retired from Vayu**: [nāda](https://nada.theyashsawarkar.dev/) plays YouTube Music and [drishya](https://drishya.theyashsawarkar.dev/) plays YouTube videos. The site and the code stay for anyone who still wants raga.
 - Website: pranali joins the family list in the footer; the site builder passes ruff.
 - New screenshots in the Spatial look, taken with made-up demo data (WebP, sharp on high-density screens).
 - The website, closer to Vayu's own: the tool's screenshot blurred behind the page, a centred hero with the logo and the verse, the page you're on as the white pill, glass "On this page" and footer panels, releases as cards. No glow behind the logo, no coloured line beside the verse.
